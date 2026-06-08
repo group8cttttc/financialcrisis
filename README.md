@@ -8,7 +8,7 @@ G08
 
 | Họ tên            | Mã sinh viên | Vai trò chính                     |
 | ----------------- | ------------ | --------------------------------- |
-| Lê Khánh Linh     | 2312380017   | UI/UX & Feedback Display          |
+| Lê Khánh Linh     | 2312380017   | Leader, UI/UX & Feedback Display  |
 | Nguyễn Châu Anh   | 2313380003   | Gameplay Flow & Player Experience |
 | Vũ Lam Duy        | 2312380807   | Scenario Data & Case Content      |
 | Hoàng Bảo Như     | 2313380025   | Decision Logic & Scoring System   |
@@ -45,8 +45,7 @@ Người dùng có thể sử dụng sản phẩm trong lớp học, buổi thuy
 * Cung cấp nhiều loại thông tin mô phỏng như news, social posts, emails và files.
 * Cho phép người chơi đọc, lựa chọn và xử lý thông tin trước khi ra quyết định.
 * Cho phép người chơi đưa ra quyết định phân bổ tài sản ở từng giai đoạn.
-* Tính toán và phản ánh kết quả dựa trên Portfolio Value, Risk Control và Due-Diligence Quality.
-* Đánh giá Due-Diligence Quality thông qua các yếu tố như Information Selection Quality, Evidence Use, Bias Control và Belief Updating.
+* Đánh giá kết quả người chơi thông qua Portfolio Value, Risk Control và Due-Diligence Quality.
 * Hiển thị kết quả cuối cùng và outcome tier của người chơi.
 * Reveal case thật phía sau mô phỏng: Global Financial Crisis 2008–2009.
 * Cho phép người chơi xem lại kết quả hoặc quay lại landing page.
@@ -57,7 +56,7 @@ Trong buổi thi cuối kỳ, nhóm sẽ demo sản phẩm trực tiếp từ re
 
 ### Cách 1: Mở bằng link demo
 
-1. Mở link demo được cung cấp trong phần **Link demo**.
+1. Mở link demo: https://financialcrisisftu.netlify.app/
 2. Chọn nút bắt đầu trên landing page.
 3. Đọc phần giới thiệu ngắn về vai trò của người chơi và bối cảnh mô phỏng.
 4. Bắt đầu Phase 1.
@@ -76,20 +75,14 @@ Nếu link demo chưa hoạt động, có thể chạy sản phẩm trực tiế
 3. Mở file `index.html` bằng trình duyệt web.
 4. Thực hiện các bước demo giống như khi dùng link online.
 
-Sản phẩm không yêu cầu đăng nhập, không yêu cầu API key và không cần cài đặt database.
+Sản phẩm là web app tĩnh sử dụng HTML, CSS và JavaScript. Không cần cài đặt thêm thư viện, không yêu cầu đăng nhập, không yêu cầu API key và không cần cài đặt database.
 
 ## Link demo nếu có
 
-* Link demo: Chưa cập nhật
+* Link demo: https://financialcrisisftu.netlify.app/
 * Tài khoản demo nếu có: Không cần tài khoản demo
 
-Link demo dự kiến nếu dùng GitHub Pages:
-
-```text
-https://ftu-legacy-62.github.io/G08/
-```
-
-Không có mật khẩu, token, API key hoặc thông tin riêng tư nào được đưa lên GitHub.
+Sản phẩm được deploy bằng Netlify và có thể mở trực tiếp trên trình duyệt. Không có mật khẩu, token, API key hoặc thông tin riêng tư nào được đưa lên GitHub.
 
 ## Ghi chú về dữ liệu nếu có
 
